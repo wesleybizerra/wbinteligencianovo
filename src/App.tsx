@@ -238,7 +238,7 @@ export default function App() {
         showToast("success", successMessage);
         setActiveTab("workspace");
       } else {
-        setAuthError(data.error || "Ocorreu um erro na autenticação.");
+        setAuthError((data.error || "Ocorreu um erro na autenticação.") + (data.detail ? ` (${data.detail})` : ""));
       }
     } catch (err: any) {
       console.error("Erro na autenticação:", err);

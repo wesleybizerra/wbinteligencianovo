@@ -78,6 +78,6 @@ export const handler: Handler = async (event) => {
     });
   } catch (error: any) {
     console.error('Erro no registro:', error);
-    return jsonResponse(500, { error: 'Erro interno no servidor durante o cadastro.' });
+    return jsonResponse(500, { error: 'Erro interno no servidor durante o cadastro.', detail: error?.message || String(error) });
   }
 };

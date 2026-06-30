@@ -61,6 +61,6 @@ export const handler: Handler = async (event) => {
     });
   } catch (error: any) {
     console.error('Erro no login:', error);
-    return jsonResponse(500, { error: 'Erro interno no servidor durante o login.' });
+    return jsonResponse(500, { error: 'Erro interno no servidor durante o login.', detail: error?.message || String(error) });
   }
 };

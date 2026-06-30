@@ -40,6 +40,6 @@ export const handler: Handler = async (event) => {
     });
   } catch (error: any) {
     console.error('Erro ao alterar créditos:', error);
-    return jsonResponse(500, { error: 'Erro interno no servidor ao alterar créditos.' });
+    return jsonResponse(500, { error: 'Erro interno no servidor ao alterar créditos.', detail: error?.message || String(error) });
   }
 };

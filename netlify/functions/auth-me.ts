@@ -14,6 +14,6 @@ export const handler: Handler = async (event) => {
     return jsonResponse(200, { user: auth.user });
   } catch (error: any) {
     console.error('Erro em /auth/me:', error);
-    return jsonResponse(500, { error: 'Erro interno no servidor.' });
+    return jsonResponse(500, { error: 'Erro interno no servidor.', detail: error?.message || String(error) });
   }
 };

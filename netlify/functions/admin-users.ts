@@ -30,6 +30,6 @@ export const handler: Handler = async (event) => {
     return jsonResponse(200, { users: userList });
   } catch (error: any) {
     console.error('Erro ao listar usuários:', error);
-    return jsonResponse(500, { error: 'Erro interno no servidor ao listar usuários.' });
+    return jsonResponse(500, { error: 'Erro interno no servidor ao listar usuários.', detail: error?.message || String(error) });
   }
 };

@@ -19,6 +19,6 @@ export const handler: Handler = async (event) => {
     return jsonResponse(200, { success: true });
   } catch (error: any) {
     console.error('Erro no logout:', error);
-    return jsonResponse(500, { error: 'Erro interno no servidor durante o logout.' });
+    return jsonResponse(500, { error: 'Erro interno no servidor durante o logout.', detail: error?.message || String(error) });
   }
 };
