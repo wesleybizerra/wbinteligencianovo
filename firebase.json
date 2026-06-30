@@ -1,8 +1,6 @@
 {
   "firestore": {
-    "database": "ai-studio-20144666-9edc-41b9-bab1-5ed8d3a7d97c",
-    "location": "us-east1",
-    "rules": "y",
-    "indexes": "y"
+    "database": "ai-studio-wbinteligencia-f1a2c09d-e740-4f73-ade0-b40cfadaf0ce",
+    "rules": "firestore.rules"
   }
 }
